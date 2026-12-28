@@ -1,4 +1,4 @@
 #Código proyecto transcriptómica espacial
 
 
-#Esta es una línea de ejemplo para comprobar que el push funciona
+#Esta es una línea de ejemplo para comprobar que el push funciona correctamente
