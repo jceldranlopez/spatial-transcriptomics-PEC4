@@ -1,4 +1,129 @@
-#Código proyecto transcriptómica espacial
+---
+title: "PEC 4 - Transcriptómica espacial - José David Celdrán López - Masiel Benítez González"
+output: pdf_document
+date: "2026-12-29"
+---
+
+# Instalación de paquetes e importación de librerías
+
+```{r}
 
 
-#Esta es una línea de ejemplo para comprobar que el push funciona correctamente.
+
+```
+
+
+# Módulos de procesamiento transcriptómico
+
+## Importación de datos
+
+```{r}
+
+
+
+```
+
+
+## Control de calidad
+
+```{r}
+
+
+
+```
+
+
+## Preprocesamiento y normalización
+
+```{r}
+
+
+
+```
+
+
+## Reducción de dimensionalidad
+
+```{r}
+
+
+
+```
+
+
+## Clustering
+
+```{r}
+
+
+
+```
+
+
+## Anotación celular
+
+```{r}
+
+
+
+```
+
+
+# Módulos de análisis de transcriptómica espacial
+
+## Reconstrucción espacial
+
+```{r}
+
+
+
+```
+
+
+
+## Expresión génica espacial
+
+```{r}
+
+
+
+```
+
+
+## Análisis de vecindad
+
+```{r}
+
+
+
+```
+
+
+## Identificación de nichos
+
+```{r}
+
+
+
+```
+
+
+## Expresión diferencial espacial
+
+```{r}
+
+
+
+```
+
+
+## Generación de informes
+
+```{r}
+
+
+
+```
+
+
+
