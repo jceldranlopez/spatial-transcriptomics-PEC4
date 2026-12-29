@@ -6,8 +6,26 @@ date: "2026-12-29"
 
 # Instalación de paquetes e importación de librerías
 
-```{r}
+```{r, message=FALSE}
 
+#Instalación de los paquetes necesarios
+
+#install.packages(c("Seurat", "ggplot2", "dplyr", "RANN", "tidyr", "patchwork",
+#                   "knitr"))
+
+library(Seurat) #Importar librería "Seurat"
+
+library(ggplot2) #Importar librería "ggplot2"
+
+library(dplyr) #Importar librería "dplyr"
+
+library(RANN) #Importar librería "RANN"
+
+library(tidyr) #Importar librería "tidyr"
+
+library(patchwork) #Importar librería "patchwork"
+
+library(rmarkdown) #Importar librería "rmarkdown" (necesario para "knitr")
 
 
 ```
